@@ -1,2 +1,1 @@
-# Learning-Challenge-
-This is learning practice challenge on scrimba
+this is learning project from Scrimba
